@@ -1,0 +1,6 @@
+remove these files:
+
+	aria_log.00000001
+	aria_log_control
+	ib_logfile0
+	ib_logfile1
